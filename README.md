@@ -28,5 +28,4 @@ This repository contains the **backend API** built using **Node.js**, **Express*
 - **dotenv for environment variables**
 
 
-## 📁 Project Structure
 
